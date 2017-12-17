@@ -56,7 +56,6 @@ The following sites also contain various technical details about zwave devices t
 
 |Site|
 |:---|
-|[Pepper 1 Zwave Device Database](http://www.pepper1.net/zwavedb/)|
 |[Z-Wave Alliance Product Database](http://products.z-wavealliance.org/)|
 
 # Contributing #
