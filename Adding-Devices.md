@@ -31,15 +31,13 @@ This is the simplest instruction and basically requires you to obtain the Manufa
  <Product type="4349" id="3130" name="ZCS101 Serial Interface"/>
 ```
 
- When specifying the name, please use the use the following format:
+ Specify `name` with the format `"<Product Code> <Product Description>"`.
 
- _<Manufacturer Product Code> <Manufacturer Product Description>_
-
- The Product Code is usually something that the manufacturer uses to identify the device, in the example above, ACT use ZCS101 as the product code. They also refer to the device as a "Serial Interface".
+ The **Product Code** is value defined by the manufacturer to identify the device (e.g. the model number).  The **Product Description** is a _short_ description of the product used by the manufacturer.  In the example above, ACT use ZCS101 as the product code, and they describe the device as a "Serial Interface".
 
  Please try to keep the entry as short as possible, as longer entries will not format so well on application/gui screens. Also, we currently only accept English entries.
 
- So, if you had a new device (Say a ABC001 Z-Wave Widget) Aeon Labs, with a Manufacturer ID of 0086, Product Type of 12AB and Product ID of 45EF, you would add the following to the `manufacturer\_specific.xml` file in the Aeon Labs Section:
+ So, if you had a new device (Say a ABC001 Z-Wave Widget) Aeon Labs, with a Manufacturer ID of 0086, Product Type of 12AB and Product ID of 45EF, you would add the following to the `manufacturer_specific.xml` file in the Aeon Labs Section:
 ```
  <Manufacturer id="0086" name="Aeon Labs">
     <Product type="12AB" id="45EF" name="ABC001 Z-Wave Widget"/>
@@ -47,7 +45,7 @@ This is the simplest instruction and basically requires you to obtain the Manufa
 ```
 Remember to add the product to the existing Manufacturer section if one already exists.
 
-  * **NOTE:** The manufacturer ID, Product Type and Product ID are entered as Hexadecimal values, so please ensure you do the right conversion if the documentation provides them as decimal.
+  * **NOTE:** The manufacturer ID, Product Type and Product ID are entered as hexadecimal values, so please ensure you do the right conversion if the documentation provides them as decimal.
 
 ## Adding Configuration Variables to the Database ##
 
